@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @mriduldk<br>👀 I’m interested in Android and Web Development<br>🌱 I’m currently learning Kotlin Multiplatform Mobile(KMM)<br>💞️ I’m looking to collaborate on any Android and Web Projects<br>📫 How to reach me : Email: mriduldas0226@gmail.com || mridul.das.9706@gmail.com
+👋 Hi, I’m @mriduldk<br>👀 I’m interested in Android and Web Development<br>🌱 I’m currently learning Kotlin Multiplatform Mobile(KMM)<br>💞️ I’m looking to collaborate on any Android and Web Projects<br>📫 How to reach me : Email: z_mriduld@nrl.co.in || mriduldas0226@gmail.com || mridul.das.9706@gmail.com
 
 
 ## 🌐 Socials:
