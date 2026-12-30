@@ -123,8 +123,8 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriduldk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mriduldk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
