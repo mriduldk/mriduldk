@@ -1,8 +1,6 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=Mridul%20Das&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%26%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=Mridul%20Das&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <!-- Typing Animation -->
@@ -125,16 +123,16 @@
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriduldk&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=mriduldk&theme=tokyonight&hide_border=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriduldk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=mriduldk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+<img src="https://streak-stats.demolab.com?user=mriduldk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mriduldk&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 
 </div>
 
