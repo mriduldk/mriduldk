@@ -3,6 +3,8 @@
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=Mridul%20Das&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%26%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" />
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=Mridul%20Das&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20and%20Mobile%20Developer&descAlignY=58&descSize=18" width="100%" />
+
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+scalable+Android+%26+Web+applications;Kotlin+%7C+React+%7C+Laravel+%7C+Spring+Boot+%7C+.NET;Exploring+Kotlin+Multiplatform+Mobile+(KMM)+%26+AI;Always+shipping+clean%2C+minimalist+UIs" alt="Typing SVG" />
@@ -123,8 +125,8 @@
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriduldk&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=mriduldk&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriduldk&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
@@ -133,10 +135,6 @@
 <br/><br/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=mriduldk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
-
-<br/><br/>
-
-<img src="https://github-contributor-stats.vercel.app/api?username=mriduldk&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
 
 </div>
 
